@@ -2,10 +2,10 @@
   "name": "js-crash-2024",
   "version": "1.0.0",
   "description": "Node crash course",
-  "main": "server.js",
+  "main": "02-http_server/server.js",
   "type": "module",
   "scripts": {
-    "start": "nodemon server.js"
+    "start": "nodemon --env-file=.env server.js"
   },
   "author": "",
   "license": "MIT",
